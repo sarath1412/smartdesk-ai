@@ -20,6 +20,8 @@ python embeddings.py        # run once to build the search index
 python controller.py chat   # type quit to leave
 ```
 
+To use the same agent as a web chat page instead of the terminal, run `python app.py` and open the link it prints (usually http://127.0.0.1:7860).
+
 To try the ticket status check without creating a ticket first, run `python tickets.py seed` once, then ask about the tickets of `jane.doe@meridian-software.example`.
 
 ## Tests
