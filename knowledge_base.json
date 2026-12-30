@@ -1,0 +1,298 @@
+{
+  "company": "Meridian Software (fictional, 400 employees, hybrid work)",
+  "contacts": {
+    "it_desk": "extension 2020, itdesk@meridian-software.example",
+    "hr": "extension 3010, hr@meridian-software.example",
+    "payroll": "payroll@meridian-software.example",
+    "security_desk": "extension 2000"
+  },
+  "deliberate_gaps": [
+    "monitor flickering or other hardware faults",
+    "office parking",
+    "relocation assistance",
+    "desk phone setup",
+    "cafeteria menu"
+  ],
+  "entries": [
+    {
+      "id": "IT-01",
+      "category": "IT",
+      "type": "how_to",
+      "topic": "Password reset",
+      "question": "How do I reset my password?",
+      "answer": "Go to the Meridian password portal at passwords.meridian-software.example and click 'Forgot Password'. Enter your employee ID and follow the link sent to your work email. Passwords must be at least 14 characters and expire every 180 days. After 5 failed sign-in attempts your account locks for 30 minutes. If you are locked out and cannot wait, call the IT desk on extension 2020."
+    },
+    {
+      "id": "IT-02",
+      "category": "IT",
+      "type": "how_to",
+      "topic": "VPN setup",
+      "question": "How do I connect to the VPN?",
+      "answer": "Install the 'Meridian Secure Connect' client from Software Center on Windows or from Self Service on a Mac. Open it, enter the server address vpn.meridian-software.example, then sign in with your work email and approve the multi-factor prompt on your phone. You need the VPN whenever you reach internal systems from outside an office. If you see 'Authentication failed', check that your phone's clock is set to automatic time and try again."
+    },
+    {
+      "id": "IT-03",
+      "category": "IT",
+      "type": "how_to",
+      "topic": "Multi-factor authentication",
+      "question": "How do I set up multi-factor authentication (MFA)?",
+      "answer": "Install an authenticator app (Microsoft Authenticator or Google Authenticator) on your phone. Open mfa.meridian-software.example, sign in, choose 'Add device' and scan the QR code. Save the backup codes it shows you in a safe place. If you lose or replace your phone, call the IT desk on extension 2020 so they can reset your MFA after checking your identity."
+    },
+    {
+      "id": "IT-04",
+      "category": "IT",
+      "type": "simple_fact",
+      "topic": "Guest Wi-Fi",
+      "question": "How do I get guests onto the Wi-Fi?",
+      "answer": "Guests use the 'Meridian-Guest' network. Reception issues a one-day access code to each visitor at check-in. The guest network only provides internet access and cannot reach internal systems. Employees should always use 'Meridian-Corp', not the guest network."
+    },
+    {
+      "id": "IT-05",
+      "category": "IT",
+      "type": "policy",
+      "topic": "Software licence requests",
+      "question": "How do I request a software licence?",
+      "answer": "Check Software Center first, because approved tools can be installed without a request. For anything else, submit a 'Software request' in the IT portal with a business reason. Your manager must approve it, and requests are usually completed within 3 business days. Paid licences are charged to your team's cost centre, so confirm your team has budget before you submit."
+    },
+    {
+      "id": "IT-06",
+      "category": "IT",
+      "type": "how_to",
+      "topic": "Work email on a phone",
+      "question": "How do I set up work email on my phone?",
+      "answer": "Install the Outlook app, add your work email address, and approve the MFA prompt. Your phone must have a screen lock turned on and will be enrolled in Meridian's mobile device management during setup. The company can remotely wipe work data from the phone if it is lost, but it cannot see or delete your personal photos or messages."
+    },
+    {
+      "id": "IT-07",
+      "category": "IT",
+      "type": "policy",
+      "topic": "Lost or stolen laptop",
+      "question": "What should I do if my laptop is lost or stolen?",
+      "answer": "Report it immediately to the IT desk on extension 2020 or to itsecurity@meridian-software.example. Do not wait to see whether it turns up. IT will lock the device remotely and wipe it if needed. If it was stolen, also file a police report within 24 hours and send the report number to IT."
+    },
+    {
+      "id": "IT-08",
+      "category": "IT",
+      "type": "how_to",
+      "topic": "Shared drive access",
+      "question": "How do I get access to a shared drive or folder?",
+      "answer": "Submit an 'Access request' in the IT portal and name the drive or folder. The owner of that data approves or declines it, and approved requests are normally applied within 2 business days. You cannot request access for someone else, so each person must submit their own request."
+    },
+    {
+      "id": "IT-09",
+      "category": "IT",
+      "type": "how_to",
+      "topic": "Phishing emails",
+      "question": "How do I report a suspicious or phishing email?",
+      "answer": "Click the 'Report Phish' button in the Outlook toolbar. Do not click any links or open attachments. If you already clicked a link or entered your password, change your password straight away at the password portal and call the IT desk on extension 2020 so they can check your account."
+    },
+    {
+      "id": "IT-10",
+      "category": "IT",
+      "type": "how_to",
+      "topic": "Network printers",
+      "question": "How do I add a network printer?",
+      "answer": "Open Settings, choose Printers, then 'Add printer' and search for the name on the label stuck to the printer, for example 3F-North. On a Mac, use System Settings, then Printers and Scanners. Sign in at the printer with your badge to release your print jobs."
+    },
+    {
+      "id": "HR-01",
+      "category": "HR",
+      "type": "policy",
+      "topic": "Casual leave",
+      "question": "How many casual leave days do I get?",
+      "answer": "You get 12 casual leave days per calendar year, credited on 1 January. You can take at most 3 days in a row. Casual leave does not carry forward, so unused days lapse on 31 December. Apply in MeridianPeople at least one day ahead, except in emergencies."
+    },
+    {
+      "id": "HR-02",
+      "category": "HR",
+      "type": "policy",
+      "topic": "Sick leave",
+      "question": "How many sick leave days do I get, and do I need a doctor's note?",
+      "answer": "You get 8 paid sick days per calendar year. If you are away for more than 2 consecutive days you must upload a medical certificate in MeridianPeople when you return. Unused sick leave does not carry forward and cannot be paid out."
+    },
+    {
+      "id": "HR-03",
+      "category": "HR",
+      "type": "policy",
+      "topic": "Earned leave",
+      "question": "How does earned leave work, and can I carry it forward or cash it in?",
+      "answer": "Earned leave builds up at 1.25 days per month, which is 15 days a year. You can carry forward up to 30 days in total. Any balance above 30 days at year end is paid out in the January payroll. For a break of 5 or more consecutive days, apply at least 14 days in advance."
+    },
+    {
+      "id": "HR-04",
+      "category": "HR",
+      "type": "policy",
+      "topic": "Maternity and paternity leave",
+      "question": "How much maternity and paternity leave is available?",
+      "answer": "Maternity leave is 26 weeks of paid leave and can start up to 8 weeks before the due date. Paternity leave is 2 weeks of paid leave and must be taken within 6 months of the birth or adoption. Tell HR at least 30 days before you plan to start, or as soon as you can if the date is early."
+    },
+    {
+      "id": "HR-05",
+      "category": "HR",
+      "type": "policy",
+      "topic": "Work from home",
+      "question": "What is the work-from-home policy?",
+      "answer": "Meridian is hybrid. The default is in the office Tuesday to Thursday and remote on Monday and Friday. With your manager's approval you can work fully remote for up to 4 weeks per year. Working from another country is not allowed unless HR approves it in advance, because it can create tax and legal issues."
+    },
+    {
+      "id": "HR-06",
+      "category": "HR",
+      "type": "how_to",
+      "topic": "Expense reimbursement",
+      "question": "How do I submit a reimbursement?",
+      "answer": "Open MeridianPeople, go to Expenses, and add each item with an itemised receipt. Submit within 30 days of the purchase. Your manager approves first, and claims over $500 also need director approval. Claims approved by the 20th are paid in that month's payroll. Later claims are paid the following month."
+    },
+    {
+      "id": "HR-07",
+      "category": "HR",
+      "type": "policy",
+      "topic": "Code of conduct",
+      "question": "What does the code of conduct require?",
+      "answer": "Treat colleagues and customers with respect, keep company and customer information confidential, and avoid conflicts of interest. Any gift worth more than $50 from a customer or supplier must be declared to HR. Use company equipment for work purposes. If you see a breach, report it to HR or to the anonymous Ethics Line."
+    },
+    {
+      "id": "HR-08",
+      "category": "HR",
+      "type": "policy",
+      "topic": "Anti-harassment",
+      "question": "How do I report harassment, and what happens next?",
+      "answer": "Meridian has zero tolerance for harassment or discrimination. Report it to HR, to a member of the Internal Complaints Committee, or anonymously through the Ethics Line. Reports are kept confidential and an investigation starts within 5 business days. Retaliating against someone who reports is itself a serious breach of policy."
+    },
+    {
+      "id": "HR-09",
+      "category": "HR",
+      "type": "simple_fact",
+      "topic": "Performance reviews",
+      "question": "When are performance reviews held?",
+      "answer": "There are two reviews a year: a mid-year check-in in June and the annual review in December. Each has a self-review, a manager review and a calibration step. Ratings are on a scale of 1 to 5. Promotions and salary changes follow the December review and take effect on 1 April."
+    },
+    {
+      "id": "HR-10",
+      "category": "HR",
+      "type": "simple_fact",
+      "topic": "Public holidays",
+      "question": "How many public holidays do we get?",
+      "answer": "Meridian observes 11 fixed public holidays plus 2 floating holidays that you choose from an optional list. The holiday calendar is published in MeridianPeople every January. Floating holidays must be booked like casual leave and do not carry forward."
+    },
+    {
+      "id": "ON-01",
+      "category": "Onboarding",
+      "type": "how_to",
+      "topic": "First-day checklist",
+      "question": "What do I do on my first day?",
+      "answer": "Arrive at reception at 9:30 with a photo ID and your signed offer letter. You will collect your badge, pick up your laptop from the IT desk, and sign the company policies in MeridianPeople. You then meet your manager and your buddy, and the team usually takes you for a welcome lunch around 12:30."
+    },
+    {
+      "id": "ON-02",
+      "category": "Onboarding",
+      "type": "simple_fact",
+      "topic": "Laptop allocation",
+      "question": "When do I get my laptop?",
+      "answer": "If you work from an office, collect your laptop from the IT desk on day one. Remote hires are sent a laptop that should arrive 3 business days before the start date, as long as HR placed the order at least 10 business days before you join. Your team chooses whether the standard 14-inch laptop is Windows or Mac."
+    },
+    {
+      "id": "ON-03",
+      "category": "Onboarding",
+      "type": "policy",
+      "topic": "Benefits enrolment",
+      "question": "How do I enrol in health insurance and other benefits?",
+      "answer": "Enrol in MeridianPeople under Benefits within 30 days of joining. Cover includes health, dental and vision, and starts from your joining date. You can add family members during that 30-day window or after a qualifying life event such as a marriage or birth. If you miss the window you must wait for open enrolment in November."
+    },
+    {
+      "id": "ON-04",
+      "category": "Onboarding",
+      "type": "simple_fact",
+      "topic": "Buddy programme",
+      "question": "What is the buddy programme?",
+      "answer": "Every new hire is paired with a buddy from a different team for their first 90 days. Your buddy is not your manager. They hold a 30-minute check-in with you every week for the first 4 weeks and help you with questions about how things work day to day."
+    },
+    {
+      "id": "ON-05",
+      "category": "Onboarding",
+      "type": "policy",
+      "topic": "Probation",
+      "question": "How long is the probation period and what happens during it?",
+      "answer": "Probation lasts 3 months and can be extended by up to 3 more months. You have a review at the end of month 2. Casual and sick leave are available from day one, but earned leave builds up and cannot be taken until you are confirmed. The notice period is 1 week during probation and 30 days after confirmation."
+    },
+    {
+      "id": "ON-06",
+      "category": "Onboarding",
+      "type": "how_to",
+      "topic": "Building badge",
+      "question": "How do I get or replace my building badge?",
+      "answer": "Your badge is issued at reception on day one and works after a photo is taken. If you lose it, tell the security desk on extension 2000 straight away so it can be deactivated. The first replacement is free, and later replacements cost $15."
+    },
+    {
+      "id": "ON-07",
+      "category": "Onboarding",
+      "type": "policy",
+      "topic": "Mandatory training",
+      "question": "What training do I have to complete when I join?",
+      "answer": "You must complete three courses in the learning portal within your first 30 days: security awareness, the code of conduct, and anti-harassment. Together they take about 3 hours. Overdue courses are reported to your manager and HR."
+    },
+    {
+      "id": "ON-08",
+      "category": "Onboarding",
+      "type": "simple_fact",
+      "topic": "Accounts before joining",
+      "question": "When are my employee ID and work email created?",
+      "answer": "Your employee ID and work email are created 2 business days before your start date. Your sign-in details are sent to your personal email on the Friday before you start. If nothing has arrived by 10:00 on your first day, ask reception to contact the IT desk."
+    },
+    {
+      "id": "PY-01",
+      "category": "Payroll",
+      "type": "simple_fact",
+      "topic": "Payday",
+      "question": "When is payday?",
+      "answer": "Salary is paid on the last working day of each month. If that day is a weekend or public holiday, you are paid on the working day before it. Changes such as bank details or tax forms must be submitted by the 20th to take effect that month."
+    },
+    {
+      "id": "PY-02",
+      "category": "Payroll",
+      "type": "how_to",
+      "topic": "Payslips",
+      "question": "Where do I find my payslip?",
+      "answer": "Open MeridianPeople, then Pay, then Payslips. Your payslip is posted on payday and you can download PDFs for the last 24 months. If a payslip is missing, email payroll@meridian-software.example."
+    },
+    {
+      "id": "PY-03",
+      "category": "Payroll",
+      "type": "how_to",
+      "topic": "Tax withholding forms",
+      "question": "How do I update my tax withholding or get my year-end tax form?",
+      "answer": "To change your withholding, update your W-4 in MeridianPeople under Pay, then Tax forms, at any time. Changes submitted by the 20th apply from that month's payroll. Your year-end W-2 is available in the same place by 31 January. HR and Payroll cannot give personal tax advice, so speak to a tax professional for that."
+    },
+    {
+      "id": "PY-04",
+      "category": "Payroll",
+      "type": "policy",
+      "topic": "Stock option vesting",
+      "question": "How does stock option vesting work?",
+      "answer": "Grants vest over 4 years with a 1-year cliff. Nothing vests before your first anniversary. At the anniversary 25% vests, and the remaining 75% vests in equal monthly parts over the following 36 months. If you leave before the cliff, none of the options vest. After you leave you have 90 days to exercise the options that have vested."
+    },
+    {
+      "id": "PY-05",
+      "category": "Payroll",
+      "type": "simple_fact",
+      "topic": "Compensation structure",
+      "question": "How is my pay structured?",
+      "answer": "Your annual pay has three parts: base salary paid monthly, an annual performance bonus, and an equity grant. The bonus target is a percentage of base salary set by your level, and it is paid in the April payroll after the December review. The exact figures are in your offer letter."
+    },
+    {
+      "id": "PY-06",
+      "category": "Payroll",
+      "type": "how_to",
+      "topic": "Bank details",
+      "question": "How do I change my bank account details?",
+      "answer": "Open MeridianPeople, go to Profile, then Bank details, and enter the new account. The bank check takes about 2 business days. Changes submitted by the 20th apply to that month's pay. If you submit later, your next payment goes to the old account."
+    },
+    {
+      "id": "PY-07",
+      "category": "Payroll",
+      "type": "policy",
+      "topic": "Payslip errors",
+      "question": "What should I do if my pay is wrong?",
+      "answer": "Email payroll@meridian-software.example within 5 business days of payday with your employee ID and what looks wrong. Corrections are normally paid in the next regular payroll. If you were underpaid by more than $500, Payroll will arrange an extra payment outside the normal cycle."
+    }
+  ]
+}
